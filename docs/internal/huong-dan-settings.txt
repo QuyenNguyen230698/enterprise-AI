@@ -1,0 +1,55 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE SETTINGS (CÀI ĐẶT HỆ THỐNG)
+=========================================================
+Danh mục: Chính sách & SOP
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Settings cho phép Admin cấu hình các thông số hệ thống gồm: cấu hình email SMTP, thông tin hồ sơ cá nhân, và các tùy chỉnh khác cho tenant.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Cấu hình Email SMTP (Settings > Email Config)
+   - Truy cập Settings > Email Config.
+   - Điền thông tin SMTP server: Host, Port, Username, Password.
+   - Chọn mã hóa: SSL/TLS hoặc STARTTLS.
+   - Đặt địa chỉ email "From" và tên hiển thị người gửi.
+   - Nhấn "Test kết nối" để kiểm tra trước khi lưu.
+   - Nhấn "Lưu cấu hình".
+
+   Thông tin SMTP thường dùng:
+   - Gmail: smtp.gmail.com, Port 587, STARTTLS (cần App Password)
+   - Outlook: smtp.office365.com, Port 587, STARTTLS
+   - SendGrid: smtp.sendgrid.net, Port 587, API Key làm Password
+
+2. Cấu hình hồ sơ cá nhân (Settings > Profile)
+   - Xem và cập nhật thông tin cá nhân: Tên hiển thị, ảnh đại diện, số điện thoại.
+   - Đổi mật khẩu: Nhập mật khẩu cũ và mật khẩu mới (tối thiểu 8 ký tự).
+   - Cài đặt ngôn ngữ và múi giờ (nếu có).
+   - Nhấn "Lưu" để áp dụng thay đổi.
+
+3. Thông báo (Notifications Settings)
+   - Chọn loại thông báo muốn nhận qua email.
+   - Tắt/bật thông báo theo từng module.
+
+LƯU Ý
+------
+- Chỉ Admin và SuperAdmin mới có thể thay đổi cấu hình SMTP.
+- Sau khi thay đổi mật khẩu, các phiên đăng nhập khác sẽ bị đăng xuất.
+- Lưu mật khẩu SMTP ở nơi an toàn; không chia sẻ thông tin này.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Test kết nối SMTP thành công nhưng email vẫn không gửi được?
+A: Kiểm tra: (1) Firewall không block port SMTP, (2) Tài khoản email chưa bị khóa do bảo mật, (3) Với Gmail: đã bật "Allow less secure apps" hoặc dùng App Password.
+
+Q: Quên mật khẩu, làm sao đặt lại?
+A: Nhấn "Quên mật khẩu" trên trang đăng nhập. Email đặt lại mật khẩu sẽ gửi đến địa chỉ email đăng ký. Nếu không nhận được, liên hệ SuperAdmin để reset trực tiếp.
+
+Q: Ảnh đại diện không upload được?
+A: Kiểm tra kích thước file (tối đa 2MB) và định dạng (JPG, PNG, WEBP). Xóa cache trình duyệt nếu vẫn gặp vấn đề.
+
+Q: Đổi múi giờ ảnh hưởng như thế nào?
+A: Tất cả thời gian hiển thị trong hệ thống sẽ được chuyển đổi theo múi giờ bạn chọn. Dữ liệu lưu trữ trên server vẫn là UTC.

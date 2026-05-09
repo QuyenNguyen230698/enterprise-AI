@@ -1,0 +1,37 @@
+# QUY TRÌNH XIN NGHỈ PHÉP NĂM 2025
+
+## 1. Các loại nghỉ phép
+- **Nghỉ phép năm:** Nhân viên được hưởng 12 ngày phép/năm. Tích lũy 1 ngày/tháng.
+- **Nghỉ bệnh:** Tối đa 30 ngày/năm có hưởng lương (cần giấy của bác sĩ từ 3 ngày trở lên).
+- **Nghỉ lễ, tết:** Theo quy định Nhà nước.
+- **Nghỉ việc riêng:** Kết hôn (3 ngày), con kết hôn (1 ngày), bố/mẹ/vợ/chồng/con mất (3 ngày).
+
+## 2. Quy trình xin nghỉ phép năm
+**Bước 1:** Nhân viên đăng nhập vào hệ thống EMTOOLS → Vào mục **Quản lý nghỉ phép** → Nhấn **Tạo đơn xin phép**.
+
+**Bước 2:** Điền thông tin:
+- Loại nghỉ phép
+- Ngày bắt đầu / kết thúc
+- Lý do nghỉ phép
+- Người bàn giao công việc (nếu nghỉ từ 2 ngày trở lên)
+
+**Bước 3:** Gửi đơn cho **Quản lý trực tiếp** phê duyệt (deadline: trước 24h khi nghỉ, trường hợp khẩn trước 2h).
+
+**Bước 4:** Quản lý xem xét và phê duyệt/từ chối trên hệ thống. Nhân viên nhận thông báo qua email.
+
+**Bước 5:** Sau khi được duyệt, bộ phận HR cập nhật số ngày phép còn lại trong hệ thống.
+
+## 3. Lưu ý quan trọng
+- Nghỉ phép năm phải đăng ký trước ít nhất **3 ngày làm việc**.
+- Phép năm không được tích lũy sang năm sau nếu không sử dụng trước ngày 31/12.
+- Nhân viên thử việc chưa được hưởng phép năm.
+- Trường hợp nghỉ khẩn cấp: liên hệ trực tiếp quản lý và bổ sung đơn sau trong vòng 24h.
+
+## 4. Số ngày phép theo năm công tác
+- Dưới 1 năm: tính theo tháng làm việc thực tế
+- Từ 1-5 năm: 12 ngày/năm
+- Từ 5-10 năm: 14 ngày/năm
+- Trên 10 năm: 16 ngày/năm
+
+## 5. Liên hệ
+Mọi thắc mắc vui lòng liên hệ bộ phận Nhân sự (HR): hr@emtools.site hoặc ext. 101.

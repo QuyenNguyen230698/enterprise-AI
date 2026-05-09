@@ -1,0 +1,47 @@
+HƯỚNG DẪN SỬ DỤNG - TRANG DASHBOARD (TỔNG QUAN)
+=================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Dashboard là trang tổng quan hiển thị các thông tin và lối tắt quan trọng sau khi đăng nhập vào hệ thống Enterprise Admin. Đây là điểm khởi đầu để điều hướng đến các module nghiệp vụ.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Truy cập Dashboard
+   - Sau khi đăng nhập thành công, hệ thống tự động chuyển đến Dashboard.
+   - Bạn cũng có thể nhấn vào logo hoặc menu "Tổng quan" để quay lại Dashboard.
+
+2. Các thành phần trên Dashboard
+   - Thanh điều hướng (Sidebar): Hiển thị các module bạn có quyền truy cập.
+   - Thẻ thông tin nhanh: Số liệu tóm tắt theo module (bookings, recruitment, offboarding...).
+   - Thông báo gần đây: Hiển thị các hoạt động mới nhất trong hệ thống.
+
+3. Điều hướng nhanh
+   - Nhấn vào các thẻ trên Dashboard để đến thẳng module tương ứng.
+   - Dùng thanh tìm kiếm (nếu có) để tìm nhanh chức năng.
+
+4. Tùy chỉnh hiển thị
+   - Một số widget có thể thu gọn/mở rộng bằng cách nhấn vào mũi tên góc phải.
+
+LƯU Ý
+------
+- Dashboard hiển thị dữ liệu theo quyền hạn của từng tài khoản. SuperAdmin thấy toàn bộ hệ thống, Admin thấy dữ liệu tenant của mình, Member chỉ thấy dữ liệu cá nhân.
+- Dữ liệu được làm mới tự động mỗi 5 phút.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Tại sao Dashboard của tôi trống?
+A: Dashboard hiển thị dữ liệu theo quyền của bạn. Nếu bạn mới được thêm vào hệ thống, chưa có dữ liệu nào liên quan đến tài khoản của bạn thì Dashboard sẽ hiển thị trống. Hãy liên hệ Admin để được cấp quyền hoặc giao việc.
+
+Q: Làm sao để xem số liệu của toàn bộ công ty?
+A: Chỉ tài khoản SuperAdmin mới thấy số liệu toàn hệ thống. Tài khoản Admin chỉ thấy dữ liệu trong tenant của mình.
+
+Q: Dashboard có cập nhật theo thời gian thực không?
+A: Dashboard tự động làm mới sau mỗi 5 phút. Bạn cũng có thể nhấn F5 hoặc làm mới trình duyệt để cập nhật ngay lập tức.
+
+Q: Tôi không thấy một module nào đó trên Dashboard?
+A: Bạn chưa được cấp quyền truy cập module đó. Liên hệ SuperAdmin để được cấp quyền trong phần Quản Lý Người Dùng > Roles & Permissions.

@@ -1,0 +1,61 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE TEMPLATES (MẪU EMAIL)
+==================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Templates quản lý các mẫu email được dùng trong các chiến dịch (Campaigns). Mỗi template là một bố cục email có thể tùy chỉnh nội dung, hình ảnh, và style theo thương hiệu công ty.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem danh sách template
+   - Vào menu "Templates" từ thanh điều hướng.
+   - Xem tất cả template: tên, xem trước thumbnail, ngày tạo/cập nhật.
+
+2. Tạo template mới
+   - Nhấn "Tạo template".
+   - Chọn bắt đầu từ: Blank (trống), Template mẫu sẵn có, hoặc Import HTML.
+   - Sử dụng trình soạn thảo kéo thả (drag & drop editor) để thiết kế.
+   - Các block có sẵn: Text, Image, Button, Divider, Social Links, Unsubscribe...
+   - Nhấn "Lưu" để lưu template.
+
+3. Chỉnh sửa template
+   - Nhấn vào template muốn chỉnh sửa.
+   - Giao diện Editor sẽ mở ra với các tùy chọn chỉnh sửa.
+   - Kéo thả block để thay đổi bố cục.
+   - Nhấn vào từng block để chỉnh sửa nội dung, màu sắc, font chữ.
+
+4. Preview và Test gửi
+   - Nhấn "Xem trước" để xem template trên desktop và mobile.
+   - Nhấn "Gửi test" để gửi email test đến địa chỉ email của bạn.
+
+5. Nhân bản template
+   - Nhấn "Nhân bản" để tạo bản sao template hiện có.
+   - Tiện lợi khi muốn tạo biến thể của template đã có.
+
+6. Sử dụng biến động (Variables)
+   - Dùng {{name}}, {{email}}, {{company}} để tự động điền thông tin người nhận.
+   - Xem danh sách biến hợp lệ trong phần hướng dẫn của editor.
+
+LƯU Ý
+------
+- Template phải có khối "Unsubscribe" để tuân thủ quy định chống spam.
+- Nên test trên nhiều email client (Gmail, Outlook) trước khi dùng cho chiến dịch lớn.
+- Xóa template đang được dùng trong chiến dịch sẽ bị cảnh báo.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Template hiển thị sai trên Outlook?
+A: Outlook không hỗ trợ nhiều CSS hiện đại. Dùng table-based layout và tránh flexbox, CSS grid trong template email.
+
+Q: Làm sao để dùng logo công ty trong template?
+A: Upload logo lên phần Media của editor hoặc dùng URL trực tiếp của logo đã được host online. Đảm bảo URL logo là public access.
+
+Q: Có thể import template HTML từ bên ngoài không?
+A: Có, nhấn "Import HTML" khi tạo template mới và dán code HTML vào. Hệ thống sẽ parse và cho phép chỉnh sửa thêm.
+
+Q: Template bị xóa nhầm, có khôi phục được không?
+A: Không có tính năng khôi phục tự động. Nên thường xuyên nhân bản template quan trọng để backup.

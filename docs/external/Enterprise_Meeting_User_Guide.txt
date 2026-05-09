@@ -1,0 +1,144 @@
+# HƯỚNG DẪN VẬN HÀNH TIÊU CHUẨN (SOP) & CẨM NANG NGƯỜI DÙNG - ENTERPRISE MEETING
+**Phiên bản:** 2.0 (Enterprise Standard)
+**Ngày cập nhật:** 07/05/2026
+**Phân loại:** Tài liệu nội bộ (Internal Confidential)
+
+---
+
+## MỞ ĐẦU
+Enterprise Meeting là hệ thống quản trị tích hợp dành cho doanh nghiệp, tập trung vào tối ưu hóa nguồn lực, tự động hóa quy trình nhân sự và chuyên nghiệp hóa truyền thông nội bộ. Tài liệu này hướng dẫn chi tiết cách thức vận hành cho từng phân hệ.
+
+---
+
+## CHƯƠNG 1: QUẢN LÝ KHÔNG GIAN VÀ LỊCH HỌP (BOOKING SYSTEM)
+
+### 1.1 Hướng dẫn vận hành
+- **Quy trình đặt chỗ:** Người dùng truy cập Dashboard -> Booking. Sử dụng bộ lọc "Khu vực" (Area) để thu hẹp phạm vi tìm kiếm (vd: Tầng 1, Khu vực phía Bắc).
+- **Trạng thái phòng:** 
+  - Màu trắng: Sẵn sàng (Available).
+  - Màu xám/Khóa (🔒): Đã có lịch hoặc đang bảo trì.
+- **Tính năng kéo-thả:** Để đặt lịch nhanh, nhấn giữ chuột tại khung giờ bắt đầu và kéo đến khung giờ kết thúc trên Calendar.
+- **Mời khách mời:** Hệ thống hỗ trợ mời nhân viên nội bộ qua Username và khách ngoài qua Email. Khi lưu lịch, thư mời (ICS) sẽ tự động được gửi vào lịch cá nhân (Google/Outlook) của người tham gia.
+
+### 1.2 Câu hỏi thường gặp (FAQ)
+**Q: Tôi có thể đặt lịch họp lặp lại (hàng tuần) không?**
+A: Hiện tại hệ thống ưu tiên đặt lịch đơn lẻ để tối ưu công suất phòng. Đối với các cuộc họp định kỳ dài hạn, vui lòng liên hệ Admin để được giữ chỗ cố định trên hệ thống.
+
+**Q: Làm sao để hủy lịch họp đã đặt?**
+A: Bạn chỉ cần click vào ô lịch của mình trên Calendar và chọn "Delete". Hệ thống sẽ tự động gửi email thông báo hủy họp đến tất cả khách mời.
+
+---
+
+## CHƯƠNG 2: QUẢN LÝ TÀI SẢN VÀ BÀN GIAO (ASSET HANDOVER)
+
+### 2.1 Hướng dẫn vận hành
+- **Khởi tạo biên bản:** Truy cập Asset Handover -> Create New. Chọn nhân sự tiếp nhận và liệt kê danh mục tài sản (Laptop, Thiết bị ngoại vi, Thẻ từ...).
+- **Quy trình ký số:** Sau khi tạo biên bản, nhân viên sẽ nhận được thông báo yêu cầu xác nhận. Việc ký tên điện tử trên hệ thống có giá trị tương đương biên bản bàn giao giấy.
+- **Kiểm kê:** Mục "Summary" cho phép quản lý xem tổng quan số lượng tài sản đang lưu kho và tài sản đang được nhân viên sử dụng.
+
+### 2.2 Câu hỏi thường gặp (FAQ)
+**Q: Nếu tài sản bị hỏng trong quá trình sử dụng, tôi báo cáo ở đâu?**
+A: Bạn không chỉnh sửa biên bản cũ. Vui lòng tạo một "Support Ticket" trong mục Support, đính kèm hình ảnh hỏng hóc. Sau khi IT xử lý, trạng thái tài sản sẽ được cập nhật lại trong mục Asset Handover.
+
+**Q: Nhân viên nghỉ việc nhưng chưa trả tài sản, hệ thống xử lý thế nào?**
+A: Phân hệ Offboarding sẽ tự động quét danh sách tài sản chưa hoàn trả từ Asset Handover và hiển thị cảnh báo "Red Flag" trong checklist nghỉ việc của nhân viên đó.
+
+---
+
+## CHƯƠNG 3: TRUYỀN THÔNG ĐA KÊNH & EMAIL MARKETING (EDITOR/LISTS)
+
+### 3.1 Hướng dẫn vận hành
+- **Quản lý danh sách (Email Lists):** Hỗ trợ phân đoạn (Segmentation) khách hàng/nhân viên. Sử dụng "Custom Fields" để lưu trữ thông tin riêng biệt phục vụ cá nhân hóa (vd: Chức vụ, Phòng ban).
+- **Thiết kế mẫu (Editor):** Trình soạn thảo Drag-and-drop cho phép chèn các biến động như `{{first_name}}`, `{{tenant_name}}`. Đảm bảo luôn sử dụng nút "Preview" để kiểm tra hiển thị trên thiết bị di động trước khi gửi.
+- **Chiến dịch (Campaign):** Thiết lập lịch gửi (Scheduled) để tối ưu tỷ lệ mở mail vào khung giờ làm việc.
+
+### 3.2 Câu hỏi thường gặp (FAQ)
+**Q: Tại sao email tôi gửi lại vào mục Spam của nhân viên?**
+A: Đảm bảo bạn đã thực hiện quy trình "Email Warmup" trong mục tương ứng. Ngoài ra, tránh dùng quá nhiều từ khóa nhạy cảm trong tiêu đề và đảm bảo cấu hình SMTP/Gmail App Password chính xác.
+
+**Q: Tôi có thể xuất danh sách những người đã mở email không?**
+A: Có. Trong mục Campaign -> Tracking Data, bạn có thể xem chi tiết danh sách người dùng đã Open, Click hoặc Unsubscribe.
+
+---
+
+## CHƯƠNG 4: QUY TRÌNH THÔI VIỆC TIÊU CHUẨN (OFFBOARDING)
+
+### 4.1 Hướng dẫn vận hành
+- **Kích hoạt quy trình:** Khi có nhân sự nghỉ việc, HR kích hoạt "Offboarding Workflow". Hệ thống sẽ tự động tạo chuỗi công việc: Thu hồi tài sản -> Bàn giao công việc -> Exit Interview -> Khóa tài khoản.
+- **Exit Interview:** Các câu hỏi được thiết lập sẵn để thu thập phản hồi khách quan từ nhân viên, giúp doanh nghiệp cải thiện môi trường làm việc.
+
+### 4.2 Câu hỏi thường gặp (FAQ)
+**Q: Tài khoản của nhân viên sẽ bị khóa khi nào?**
+A: Ngay sau khi bước cuối cùng trong checklist Offboarding được đánh dấu hoàn thành, quyền truy cập (JWT Token) của nhân viên đó sẽ bị vô hiệu hóa trên toàn hệ thống.
+
+---
+
+## CHƯƠNG 5: CHỮ KÝ SỐ VÀ PHÁP LÝ ĐIỆN TỬ (SIGN HUB)
+
+### 5.1 Hướng dẫn vận hành
+- **Luồng ký duyệt:** Tải file PDF cần ký -> Chọn người ký (có thể thiết lập thứ tự ký 1, 2, 3).
+- **Dấu thời gian (Timestamp):** Mỗi chữ ký đều đi kèm với chứng thực thời gian và địa chỉ IP của người ký để đảm bảo tính chống chối bỏ (Non-repudiation).
+
+### 5.2 Câu hỏi thường gặp (FAQ)
+**Q: Chữ ký trên Sign Hub có an toàn không?**
+A: Hệ thống sử dụng mã hóa AES-256 để bảo vệ tài liệu. Mọi thao tác xem, sửa, ký đều được ghi lại trong "Audit Log" để phục vụ tra cứu pháp lý nếu có tranh chấp.
+
+---
+
+## CHƯƠNG 6: HỖ TRỢ KỸ THUẬT & CÀI ĐẶT (SUPPORT & SETTINGS)
+
+### 6.1 Hướng dẫn vận hành
+- **Support Ticket:** Dành cho mọi yêu cầu phát sinh (Lỗi phần mềm, yêu cầu thiết bị, báo cáo sự cố).
+- **Roadmap:** Nơi người dùng theo dõi các tính năng sắp ra mắt. Bạn có thể gửi "Feature Request" (Yêu cầu tính năng) trực tiếp tại đây.
+- **Billing:** Chỉ dành cho Admin quản lý gói cước và phương thức thanh toán.
+
+### 6.2 Câu hỏi thường gặp (FAQ)
+**Q: Tôi gặp lỗi "401 Unauthorized" khi đang dùng, tại sao?**
+A: Phiên làm việc của bạn đã hết hạn hoặc Token bảo mật bị thay đổi. Vui lòng đăng xuất và đăng nhập lại để hệ thống cấp lại quyền truy cập mới.
+
+**Q: Làm sao để thay đổi ngôn ngữ giao diện?**
+A: Truy cập Settings -> Profile, chọn ngôn ngữ mong muốn (Tiếng Việt/Tiếng Anh). Hệ thống sẽ tự động cập nhật toàn bộ nhãn (label) và thông báo.
+
+---
+
+## CHƯƠNG 7: QUẢN TRỊ NHÂN SỰ VÀ CHIÊU MỘ TÀI NĂNG (HR & RECRUITMENT)
+
+### 7.1 Hướng dẫn vận hành
+- **Quản lý người dùng (User Management):** Admin có quyền khởi tạo tài khoản, gán Role (SuperAdmin, Admin, Member) và quản lý trạng thái hoạt động của nhân viên.
+- **Phân tích hồ sơ (CV Matching):** Sử dụng công nghệ AI để so khớp kỹ năng của ứng viên với mô tả công việc (JD). Hệ thống sẽ chấm điểm và xếp hạng ứng viên tự động.
+- **Quản lý liên hệ (Contact):** Lưu trữ thông tin đối tác, khách hàng và ứng viên tiềm năng một cách tập trung.
+
+### 7.2 Câu hỏi thường gặp (FAQ)
+**Q: Tôi có thể giới hạn quyền truy cập của một nhân viên vào mục Billing không?**
+A: Có. Bạn chỉ cần gán quyền "Member" cho nhân viên đó. Quyền truy cập Billing và cấu hình hệ thống chỉ dành riêng cho Role "Admin" và "SuperAdmin".
+
+**Q: Làm sao để AI chấm điểm CV chính xác hơn?**
+A: Đảm bảo JD được viết rõ ràng các từ khóa về kỹ năng (Skills) và kinh nghiệm. AI sẽ dựa vào các thực thể (Entities) này để đối chiếu với nội dung trong CV của ứng viên.
+
+---
+
+## CHƯƠNG 8: BẢO MẬT, TUÂN THỦ VÀ QUẢN TRỊ DỮ LIỆU (COMPLIANCE)
+
+### 8.1 Tiêu chuẩn bảo mật
+- **Mã hóa dữ liệu:** Toàn bộ dữ liệu nhạy cảm được mã hóa ở trạng thái nghỉ (At-rest) bằng chuẩn AES-256.
+- **Xác thực:** Sử dụng JSON Web Token (JWT) có thời hạn để đảm bảo phiên làm việc của người dùng luôn an toàn.
+- **Audit Logs:** Mọi hành động thay đổi dữ liệu hệ thống đều được ghi vết (Log) kèm theo định danh người thực hiện và mốc thời gian.
+
+### 8.2 Tuân thủ quốc tế
+- **GDPR (General Data Protection Regulation):** Hỗ trợ quyền được quên (Right to be forgotten) và trích xuất dữ liệu cá nhân cho người dùng.
+- **CAN-SPAM & CASL:** Tuân thủ các quy định quốc tế về gửi email thương mại, đảm bảo luôn có liên kết "Unsubscribe" trong mỗi email gửi đi.
+
+---
+
+## PHỤ LỤC: GIẢI THÍCH THUẬT NGỮ (GLOSSARY)
+
+1. **Tenant:** Định danh cho một tổ chức/công ty riêng biệt trên hệ thống dùng chung (Multi-tenancy).
+2. **RAG (Retrieval-Augmented Generation):** Công nghệ AI giúp hệ thống tìm kiếm thông tin trong tài liệu nội bộ để trả lời chính xác cho người dùng.
+3. **JWT (JSON Web Token):** Một chuỗi mã hóa dùng để xác thực quyền truy cập của người dùng mà không cần gửi mật khẩu liên tục.
+4. **SOP (Standard Operating Procedure):** Quy trình vận hành tiêu chuẩn được thiết lập để nhân viên thực hiện theo.
+5. **Warmup (Email):** Quá trình tăng dần uy tín của tên miền gửi email để tránh bị các bộ lọc thư rác chặn lại.
+
+---
+**Ghi chú:** Mọi thắc mắc kỹ thuật vượt ngoài tài liệu này, vui lòng gửi email về bộ phận vận hành.
+**Email hỗ trợ:** quyen.nc.dev@gmail.com
+**Hệ thống Enterprise Meeting - Đỉnh cao quản trị số.**

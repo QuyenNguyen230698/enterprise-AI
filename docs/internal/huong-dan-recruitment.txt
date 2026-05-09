@@ -1,0 +1,57 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE RECRUITMENT (TUYỂN DỤNG)
+======================================================
+Danh mục: Nhân sự & HR
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Recruitment hỗ trợ quản lý toàn bộ quy trình tuyển dụng: đăng tin tuyển dụng, quản lý hồ sơ ứng viên, lên lịch phỏng vấn, và theo dõi tiến độ từng ứng viên qua các vòng tuyển dụng.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem danh sách vị trí tuyển dụng
+   - Vào menu "Recruitment" từ thanh điều hướng.
+   - Hiển thị tất cả vị trí đang tuyển: tên vị trí, phòng ban, số ứng viên, trạng thái.
+
+2. Tạo vị trí tuyển dụng mới
+   - Nhấn "Tạo vị trí".
+   - Điền: Tên vị trí, mô tả công việc, yêu cầu, mức lương (tùy chọn), phòng ban, số lượng cần tuyển.
+   - Đặt trạng thái: Nháp (chưa đăng) hoặc Đang tuyển.
+   - Nhấn "Lưu".
+
+3. Quản lý hồ sơ ứng viên
+   - Nhấn vào vị trí để xem danh sách ứng viên đã ứng tuyển.
+   - Xem CV của từng ứng viên (hỗ trợ xem trực tiếp PDF).
+   - Chuyển trạng thái ứng viên qua từng bước:
+     a. Mới nộp → b. Xét hồ sơ → c. Phỏng vấn → d. Offer → e. Đã tuyển / Từ chối
+
+4. Lên lịch phỏng vấn
+   - Trong chi tiết ứng viên, chọn "Lên lịch phỏng vấn".
+   - Chọn ngày giờ, hình thức (trực tiếp/online), người phỏng vấn.
+   - Hệ thống gửi email mời phỏng vấn cho ứng viên tự động.
+
+5. Xem CV ứng viên (HR Preview)
+   - Nhấn "Xem CV" để mở trang xem CV inline không cần tải xuống.
+   - Hỗ trợ định dạng PDF.
+
+LƯU Ý
+------
+- Chỉ HR và Admin mới có thể tạo và quản lý vị trí tuyển dụng.
+- Thông tin lương và offer là dữ liệu nhạy cảm, chỉ HR/Admin mới xem được.
+- Dữ liệu ứng viên được bảo mật theo quy định GDPR nội bộ công ty.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Ứng viên không nhận được email mời phỏng vấn?
+A: Kiểm tra email ứng viên đã nhập đúng chưa. Kiểm tra cấu hình SMTP trong Settings. Hoặc liên hệ ứng viên trực tiếp để thông báo.
+
+Q: Làm sao để tìm ứng viên đã từng ứng tuyển trước đây?
+A: Dùng ô tìm kiếm trên trang Recruitment, tìm theo tên hoặc email. Hệ thống lưu toàn bộ lịch sử ứng tuyển.
+
+Q: Tôi có thể ứng viên ứng vào nhiều vị trí cùng lúc không?
+A: Có, một ứng viên có thể ứng tuyển nhiều vị trí. Hệ thống sẽ tạo hồ sơ riêng cho mỗi vị trí.
+
+Q: Làm sao export danh sách ứng viên ra Excel?
+A: Nhấn nút "Export" trên trang danh sách ứng viên của từng vị trí. File Excel sẽ được tải xuống tự động.

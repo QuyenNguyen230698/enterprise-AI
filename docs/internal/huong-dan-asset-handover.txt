@@ -1,0 +1,57 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE ASSET HANDOVER (BÀN GIAO TÀI SẢN)
+===============================================================
+Danh mục: Nhân sự & HR
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Asset Handover quản lý quy trình bàn giao tài sản công ty khi nhân viên nghỉ việc, chuyển phòng ban, hoặc nhận tài sản mới. Đảm bảo mọi tài sản được theo dõi và xác nhận đầy đủ.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem danh sách bàn giao tài sản
+   - Vào menu "Asset Handover" từ thanh điều hướng.
+   - Danh sách hiển thị người giao, người nhận, tài sản, trạng thái, ngày tạo.
+
+2. Tạo phiếu bàn giao tài sản mới
+   - Nhấn "Tạo phiếu bàn giao".
+   - Chọn loại bàn giao: Nghỉ việc / Chuyển bộ phận / Cấp mới.
+   - Chọn nhân viên liên quan (người giao và người nhận).
+   - Thêm danh sách tài sản: tên, mã tài sản, số serial, tình trạng.
+   - Đính kèm hình ảnh tài sản nếu cần.
+   - Nhấn "Lưu và gửi" để gửi thông báo cho các bên liên quan.
+
+3. Xác nhận bàn giao
+   - Người nhận tài sản sẽ nhận email với link xác nhận.
+   - Kiểm tra từng tài sản và xác nhận đã nhận đủ.
+   - Nếu có vấn đề, ghi chú vào ô nhận xét trước khi xác nhận.
+
+4. In phiếu bàn giao
+   - Nhấn "In phiếu" để xuất PDF phiếu bàn giao có chữ ký điện tử (nếu đã ký).
+
+5. Theo dõi trạng thái
+   - Chờ xác nhận: Đã tạo, chờ người nhận xác nhận.
+   - Đã xác nhận: Hai bên đã đồng ý.
+   - Có vấn đề: Có ghi chú bất đồng, cần xử lý.
+
+LƯU Ý
+------
+- Mỗi phiếu bàn giao phải có ít nhất 1 tài sản.
+- Ảnh tài sản giúp tránh tranh chấp về tình trạng khi bàn giao.
+- Phiếu đã xác nhận không thể chỉnh sửa, chỉ Admin mới có thể hủy nếu cần.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Người nhận không nhận được email xác nhận?
+A: Kiểm tra email người nhận đúng trong hệ thống. HR hoặc Admin có thể gửi lại link xác nhận từ chi tiết phiếu bàn giao.
+
+Q: Tôi có thể thêm tài sản vào phiếu đã tạo không?
+A: Chỉ khi phiếu đang ở trạng thái "Chờ xác nhận". Sau khi đã xác nhận thì không thể sửa.
+
+Q: Phiếu bàn giao có giá trị pháp lý không?
+A: Phiếu bàn giao có chữ ký điện tử và được lưu trữ trên hệ thống, có thể dùng làm bằng chứng nội bộ. Tuy nhiên, với tài sản giá trị cao, nên có thêm văn bản giấy.
+
+Q: Làm sao để tìm lịch sử bàn giao của một nhân viên?
+A: Tìm kiếm theo tên nhân viên hoặc email trong ô tìm kiếm của trang Asset Handover. Tất cả phiếu có liên quan đến nhân viên đó sẽ hiện ra.

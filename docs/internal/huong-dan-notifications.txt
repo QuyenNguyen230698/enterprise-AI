@@ -1,0 +1,47 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE NOTIFICATIONS (THÔNG BÁO)
+======================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Notifications hiển thị tất cả thông báo từ hệ thống gửi đến bạn: cập nhật trạng thái booking, offboarding, support ticket, phê duyệt, và các sự kiện quan trọng khác.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem thông báo
+   - Nhấn vào icon chuông trên thanh điều hướng hoặc vào menu "Notifications".
+   - Thông báo chưa đọc được hiển thị với nền tô sáng.
+   - Thông báo được sắp xếp theo thời gian, mới nhất lên đầu.
+
+2. Đọc và thao tác với thông báo
+   - Nhấn vào thông báo để đánh dấu đã đọc và chuyển đến nội dung liên quan.
+   - Nhấn "Đánh dấu tất cả đã đọc" để đọc tất cả cùng lúc.
+   - Xóa thông báo không cần thiết bằng nút Xóa.
+
+3. Lọc thông báo
+   - Lọc theo loại: Tất cả / Chưa đọc / Booking / Support / Offboarding...
+   - Lọc theo thời gian: Hôm nay / Tuần này / Tháng này.
+
+4. Cài đặt thông báo
+   - Vào Settings > Notifications để tùy chỉnh loại thông báo muốn nhận.
+   - Có thể bật thông báo trình duyệt (browser push notification) nếu được yêu cầu.
+
+LƯU Ý
+------
+- Thông báo được giữ lại trong 90 ngày, sau đó tự động xóa.
+- Thông báo khẩn cấp từ Admin sẽ xuất hiện dưới dạng popup toàn màn hình.
+- Admin có thể gửi thông báo broadcast đến toàn bộ tenant.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Tôi không nhận được thông báo dù có sự kiện mới?
+A: Kiểm tra: (1) Đã bật thông báo trong Settings chưa, (2) Trình duyệt có cho phép nhận push notification không (nhấn vào icon khóa trên thanh địa chỉ), (3) Thử làm mới trang.
+
+Q: Thông báo hiện ra quá nhiều, làm sao giảm?
+A: Vào Settings > Notifications và tắt các loại thông báo bạn không cần. Ví dụ: tắt thông báo cho mỗi lần cập nhật booking nhỏ.
+
+Q: Thông báo đã đọc rồi nhưng vẫn hiện số đỏ trên chuông?
+A: Làm mới trang (F5). Nếu vẫn còn, đăng xuất và đăng nhập lại để đồng bộ trạng thái.

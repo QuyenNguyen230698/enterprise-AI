@@ -1,0 +1,59 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE SUPPORT (HỖ TRỢ KỸ THUẬT)
+========================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Support cho phép nhân viên tạo yêu cầu hỗ trợ kỹ thuật (ticket) và theo dõi tiến trình xử lý. Đội IT/Admin sẽ tiếp nhận và phản hồi qua hệ thống này.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem danh sách ticket của bạn
+   - Vào menu "Support" từ thanh điều hướng.
+   - Hiển thị tất cả ticket bạn đã tạo: tiêu đề, trạng thái, ngày tạo, ngày cập nhật.
+
+2. Tạo ticket hỗ trợ mới
+   - Nhấn "Tạo yêu cầu hỗ trợ".
+   - Điền tiêu đề mô tả vấn đề.
+   - Chọn loại vấn đề: Phần cứng / Phần mềm / Tài khoản / Mạng / Khác.
+   - Chọn mức độ ưu tiên: Thấp / Trung bình / Cao / Khẩn cấp.
+   - Mô tả chi tiết vấn đề, đính kèm ảnh chụp màn hình nếu cần.
+   - Nhấn "Gửi yêu cầu".
+
+3. Theo dõi và cập nhật ticket
+   - Nhấn vào ticket để xem chi tiết và lịch sử trao đổi.
+   - Thêm bình luận để cung cấp thêm thông tin cho đội hỗ trợ.
+   - Nhận thông báo qua email khi ticket được cập nhật.
+
+4. Trạng thái ticket
+   - Mới (New): Chưa có người xử lý.
+   - Đang xử lý (In Progress): Đội IT đang xem xét.
+   - Chờ phản hồi (Waiting): Đội IT chờ thêm thông tin từ bạn.
+   - Đã giải quyết (Resolved): Vấn đề đã được xử lý.
+   - Đóng (Closed): Ticket đã đóng sau khi xác nhận.
+
+5. Đánh giá hỗ trợ
+   - Sau khi ticket được đóng, bạn có thể đánh giá chất lượng hỗ trợ (1-5 sao).
+
+LƯU Ý
+------
+- Không tạo nhiều ticket cho cùng một vấn đề; hãy cập nhật ticket hiện có.
+- Với vấn đề khẩn cấp ảnh hưởng toàn hệ thống, liên hệ trực tiếp đội IT qua hotline.
+- Admin có thể xem và quản lý tất cả ticket trong tenant.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Ticket của tôi đã bao lâu chưa được phản hồi?
+A: Thời gian phản hồi tiêu chuẩn: Khẩn cấp < 1 tiếng, Cao < 4 tiếng, Trung bình < 1 ngày làm việc, Thấp < 3 ngày làm việc. Nếu quá thời gian, liên hệ trưởng phòng IT.
+
+Q: Tôi có thể mở lại ticket đã đóng không?
+A: Có, nhấn "Mở lại" trong chi tiết ticket. Ticket sẽ chuyển về trạng thái "Mới".
+
+Q: Làm sao để biết ai đang xử lý ticket của tôi?
+A: Trong chi tiết ticket có thông tin "Người phụ trách" hiển thị tên thành viên IT đang xử lý.
+
+Q: Tôi cần gửi file lớn hơn 10MB để mô tả vấn đề?
+A: Upload file lên Google Drive hoặc OneDrive và paste link vào phần mô tả hoặc bình luận của ticket.

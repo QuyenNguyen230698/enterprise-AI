@@ -1,0 +1,74 @@
+services:
+  api:
+    build: .
+    container_name: enterprise_knowledge_api
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+    volumes:
+      - .:/app
+      - ./uploads:/app/uploads
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=postgresql://admin:Quyen20262027@knowledge_db:5432/enterprise_knowledge
+      - REDIS_URL=redis://:Quyen20262027@redis:6379/0
+      - UPLOAD_DIR=/app/uploads
+      - DOCS_DIR=/app/docs
+    depends_on:
+      knowledge_db:
+        condition: service_healthy
+    networks:
+      - knowledge-internal
+      - meeting_net
+
+  watcher:
+    build: .
+    restart: unless-stopped
+    command: python -m app.services.watcher
+    volumes:
+      - .:/app
+      - ./uploads:/app/uploads
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=postgresql://admin:Quyen20262027@knowledge_db:5432/enterprise_knowledge
+      - REDIS_URL=redis://:Quyen20262027@redis:6379/0
+      - UPLOAD_DIR=/app/uploads
+      - DOCS_DIR=/app/docs
+    depends_on:
+      knowledge_db:
+        condition: service_healthy
+    networks:
+      - knowledge-internal
+      - meeting_net
+
+  knowledge_db:
+    image: pgvector/pgvector:pg16
+    container_name: enterprise_knowledge_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: Quyen20262027
+      POSTGRES_DB: enterprise_knowledge
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d enterprise_knowledge"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - knowledge-internal
+
+networks:
+  knowledge-internal:
+    driver: bridge
+  meeting_net:
+    name: enterprise-backend_meeting_net
+    external: true
+
+volumes:
+  pgdata:

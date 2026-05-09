@@ -1,0 +1,57 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE BOOKINGS (ĐẶT PHÒNG / ĐẶT LỊCH)
+=============================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Bookings cho phép nhân viên đặt phòng họp, đặt lịch sử dụng tài nguyên hoặc đăng ký tham gia các sự kiện nội bộ trong công ty.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem danh sách đặt lịch
+   - Vào menu "Bookings" từ thanh điều hướng.
+   - Danh sách hiển thị tất cả các booking theo thời gian, trạng thái.
+   - Dùng bộ lọc (ngày, loại phòng, trạng thái) để tìm kiếm nhanh.
+
+2. Tạo booking mới
+   - Nhấn nút "Tạo mới" hoặc "New Booking".
+   - Chọn ngày giờ, phòng/tài nguyên cần đặt.
+   - Điền thông tin mục đích, số người tham dự.
+   - Nhấn "Xác nhận" để hoàn thành.
+
+3. Chỉnh sửa / Hủy booking
+   - Nhấn vào booking muốn thay đổi.
+   - Chọn "Chỉnh sửa" để thay đổi thông tin hoặc "Hủy" để hủy booking.
+   - Booking chỉ có thể hủy trước thời gian bắt đầu ít nhất 1 tiếng.
+
+4. Xem trạng thái booking
+   - Chờ duyệt (Pending): Đang chờ Admin phê duyệt.
+   - Đã xác nhận (Confirmed): Booking được chấp thuận.
+   - Bị từ chối (Rejected): Admin từ chối booking.
+   - Đã hủy (Cancelled): Người dùng đã tự hủy.
+
+LƯU Ý
+------
+- Mỗi phòng/tài nguyên chỉ được đặt 1 lần cho cùng một khung giờ.
+- Admin có thể xem và quản lý tất cả booking trong tenant.
+- Thông báo xác nhận sẽ được gửi qua email sau khi booking được duyệt.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Tôi đặt phòng xong nhưng không nhận được email xác nhận?
+A: Kiểm tra thư mục spam/junk. Nếu vẫn không thấy, liên hệ Admin để kiểm tra cấu hình email hoặc xác nhận trạng thái booking trực tiếp trên hệ thống.
+
+Q: Tại sao nút "Tạo mới" bị ẩn?
+A: Bạn có thể chưa được cấp quyền tạo booking. Liên hệ Admin để kiểm tra quyền truy cập.
+
+Q: Làm sao để biết phòng nào còn trống?
+A: Hệ thống sẽ hiển thị các slot thời gian còn trống khi bạn chọn phòng và ngày giờ mong muốn. Các slot đã đặt sẽ bị disable hoặc hiển thị màu khác.
+
+Q: Tôi có thể đặt thay cho người khác không?
+A: Admin có thể đặt booking thay cho nhân viên khác. Tài khoản thường chỉ tạo được booking cho bản thân.
+
+Q: Booking bị từ chối, tôi có thể khiếu nại không?
+A: Có thể tạo lại booking với thông tin điều chỉnh hoặc liên hệ trực tiếp Admin của tenant để được hỗ trợ.

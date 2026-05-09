@@ -1,0 +1,71 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE QUẢN LÝ NGƯỜI DÙNG (USER MANAGEMENT)
+==================================================================
+Danh mục: Chính sách & SOP
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Quản Lý Người Dùng cho phép SuperAdmin quản lý toàn bộ hệ thống tenant, người dùng, roles và permissions. Admin tenant có thể quản lý người dùng trong tenant của mình.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. TAB NGƯỜI DÙNG
+
+1.1. Quản lý Tenant (SuperAdmin)
+   - Xem danh sách tất cả tenant trong hệ thống.
+   - Tạo tenant mới: Nhấn "Tạo Tenant", điền Tenant ID, Tên, Domain, Logo URL, Thông tin liên hệ.
+   - Chỉnh sửa / Vô hiệu hóa tenant: Nhấn icon Edit trên thẻ tenant.
+   - Nhấn vào thẻ tenant để quản lý người dùng trong tenant đó.
+
+1.2. Quản lý Người dùng trong Tenant
+   - Xem danh sách user: email, tên, phòng ban, chức danh, điện thoại, role, trạng thái.
+   - Thêm user mới: Nhấn "Thêm User", điền thông tin và chọn role.
+   - Chỉnh sửa user: Nhấn icon Edit trên thẻ user.
+   - Kích hoạt / Vô hiệu hóa: Nhấn icon toggle trạng thái.
+   - Xóa user: Nhấn icon Xóa và xác nhận.
+
+2. TAB ROLES & PERMISSIONS (SuperAdmin only)
+
+2.1. Quản lý Roles
+   - Xem danh sách tất cả roles trong hệ thống.
+   - Tạo role mới: Nhấn "+" bên cạnh tiêu đề Roles.
+   - Chỉnh sửa tên role: Nhấn icon Edit.
+   - Xóa role: Nhấn icon Xóa (không thể xóa role đang được gán cho user).
+
+2.2. Ma trận phân quyền (Permission Matrix)
+   - Chọn một role bên trái để xem permissions đang được gán.
+   - Tick/untick checkbox để thêm/bỏ permission cho role đó.
+   - Permissions được nhóm theo app_group để dễ quản lý.
+   - Dùng ô tìm kiếm để lọc permission theo tên.
+   - Nhấn "Lưu thay đổi" để áp dụng. Sẽ có cảnh báo nếu chưa lưu.
+
+2.3. Tạo / Chỉnh sửa Permission
+   - Nhấn "Thêm Permission" để tạo quyền mới.
+   - Điền: Icon (Bootstrap Icons), Tên, Mô tả, App Path, App Group, Permission cha (nếu có).
+   - Nhấn vào permission trong danh sách để chỉnh sửa.
+
+LƯU Ý
+------
+- Chỉ SuperAdmin mới thấy tab Roles & Permissions.
+- Thay đổi permissions của role ảnh hưởng ngay lập tức đến tất cả user có role đó.
+- Không nên xóa permission đang được dùng vì có thể ảnh hưởng đến tính năng hệ thống.
+- Tenant Admin (is_tenant_admin = true) có quyền mở rộng trong tenant của mình.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Tôi gán role cho user nhưng user vẫn không truy cập được module?
+A: Kiểm tra role đó đã được gán đúng permissions chưa trong tab Roles & Permissions. User cần logout và login lại để quyền mới có hiệu lực.
+
+Q: Làm sao để cho user là Admin của một tenant?
+A: Khi thêm/sửa user, bật toggle "Tenant Admin". User này sẽ có quyền Admin trong tenant đó mà không cần là SuperAdmin.
+
+Q: Tôi lỡ xóa permission quan trọng, hệ thống báo lỗi?
+A: Tạo lại permission với đúng thông tin (app_path, app_group) và gán vào các roles tương ứng. Liên hệ dev team nếu cần hỗ trợ.
+
+Q: Sự khác nhau giữa SuperAdmin, Admin và Member là gì?
+A: SuperAdmin (role_id: 2000000001): quản lý toàn hệ thống, mọi tenant. Admin: quản lý trong phạm vi tenant. Member: chỉ dùng các tính năng được cấp phép theo role.
+
+Q: Có thể gán nhiều role cho một user không?
+A: Hiện tại mỗi user chỉ có một role chính. Quyền hạn được mở rộng qua permission matrix của role đó.

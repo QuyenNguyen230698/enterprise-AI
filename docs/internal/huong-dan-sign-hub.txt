@@ -1,0 +1,51 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE SIGN HUB (KÝ TÀI LIỆU ĐIỆN TỬ)
+============================================================
+Danh mục: Pháp lý
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Sign Hub là module ký tài liệu điện tử, cho phép nhân viên và các bên liên quan ký xác nhận tài liệu online mà không cần in ấn. Tích hợp trong quy trình offboarding và các văn bản nội bộ khác.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Nhận yêu cầu ký tài liệu
+   - Bạn sẽ nhận email với link ký tài liệu, hoặc thông báo trong hệ thống.
+   - Nhấn link hoặc vào menu "Sign Hub" để xem tài liệu cần ký.
+
+2. Xem và ký tài liệu
+   - Đọc kỹ toàn bộ nội dung tài liệu trước khi ký.
+   - Kéo xuống cuối tài liệu để thấy ô ký tên.
+   - Chọn kiểu ký: Ký bằng chuột (vẽ chữ ký), Nhập tên, hoặc Upload ảnh chữ ký.
+   - Điền ngày ký (thường tự động theo ngày hiện tại).
+   - Nhấn "Xác nhận ký" và nhập OTP (nếu được yêu cầu).
+
+3. Xem tài liệu đã ký
+   - Tab "Đã ký" hiển thị tất cả tài liệu bạn đã ký.
+   - Nhấn "Tải xuống" để lưu bản PDF có chữ ký.
+
+4. Từ chối ký (nếu có vấn đề)
+   - Nhấn "Từ chối" và ghi rõ lý do.
+   - Người tạo tài liệu sẽ được thông báo để xử lý.
+
+LƯU Ý
+------
+- Chữ ký điện tử trong hệ thống có giá trị tương đương chữ ký tay theo quy định nội bộ.
+- Không chia sẻ link ký tài liệu cho người khác; mỗi link chỉ dùng cho một người.
+- Sau khi ký, không thể hủy chữ ký. Nếu có sai sót, liên hệ HR/Admin để xử lý.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Tôi không nhận được email yêu cầu ký?
+A: Kiểm tra thư mục spam. Hoặc đăng nhập hệ thống, vào Sign Hub để xem trực tiếp tài liệu cần ký.
+
+Q: Link ký tài liệu hết hạn rồi?
+A: Liên hệ HR/Admin để gửi lại link mới. Link ký thường có hiệu lực 7 ngày.
+
+Q: Tôi ký nhầm tài liệu, có thể hủy không?
+A: Không thể hủy chữ ký đã xác nhận. Liên hệ ngay HR/Admin để xử lý theo quy trình nội bộ.
+
+Q: Chữ ký điện tử có an toàn và hợp lệ không?
+A: Chữ ký được mã hóa và lưu trữ an toàn. Hệ thống lưu timestamp, IP, và thông tin xác thực người ký để đảm bảo tính toàn vẹn.

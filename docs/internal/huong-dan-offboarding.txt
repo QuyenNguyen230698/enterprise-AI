@@ -1,0 +1,65 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE OFFBOARDING (QUY TRÌNH NGHỈ VIỆC)
+==============================================================
+Danh mục: Nhân sự & HR
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Offboarding quản lý toàn bộ quy trình nghỉ việc của nhân viên, bao gồm: bàn giao công việc, bàn giao tài sản, ký tài liệu điện tử, và phỏng vấn thôi việc (exit interview).
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem danh sách offboarding
+   - Vào menu "Offboarding" từ thanh điều hướng.
+   - Xem tất cả nhân viên đang trong quy trình nghỉ việc.
+   - Lọc theo trạng thái: Đang tiến hành, Hoàn thành, Đã hủy.
+
+2. Tạo hồ sơ offboarding mới (HR/Admin)
+   - Nhấn "Tạo Offboarding".
+   - Chọn nhân viên cần offboard.
+   - Đặt ngày nghỉ việc chính thức.
+   - Gán người phụ trách từng bước (bàn giao, tài sản...).
+   - Hệ thống tự tạo checklist theo template đã cấu hình.
+
+3. Các bước trong quy trình offboarding
+   a. Bàn giao công việc (Job Handover):
+      - Nhân viên điền form bàn giao: danh sách dự án, tài liệu, liên hệ quan trọng.
+      - Người nhận bàn giao xác nhận.
+   b. Bàn giao tài sản (Asset Handover):
+      - Liệt kê tài sản công ty: laptop, điện thoại, thẻ từ...
+      - HR xác nhận đã nhận lại đủ.
+   c. Ký tài liệu (Sign Hub):
+      - Nhân viên ký xác nhận các tài liệu cần thiết (biên bản bàn giao, cam kết bảo mật...).
+   d. Phỏng vấn thôi việc (Exit Interview):
+      - Nhân viên điền form phỏng vấn online.
+      - HR xem xét và lưu kết quả.
+
+4. Dashboard Offboarding
+   - Xem tiến độ tổng thể của từng hồ sơ.
+   - Nhắc nhở các bước chưa hoàn thành.
+
+LƯU Ý
+------
+- Offboarding phải được tạo bởi HR hoặc Admin.
+- Nhân viên chỉ thấy và thao tác các bước được giao cho họ.
+- Tất cả hành động trong offboarding được ghi lại log để kiểm toán.
+- Sau khi hoàn thành toàn bộ checklist, tài khoản nhân viên sẽ bị vô hiệu hóa tự động (tùy cấu hình).
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Nhân viên không nhận được link bàn giao?
+A: Kiểm tra email nhân viên đã đúng trong hệ thống chưa. Hoặc HR có thể gửi lại link trực tiếp từ chi tiết hồ sơ offboarding.
+
+Q: Tôi là nhân viên, làm sao hoàn thành form bàn giao?
+A: Kiểm tra email nhận link bàn giao, hoặc đăng nhập hệ thống và vào menu "Offboarding" để xem các việc được giao cho bạn.
+
+Q: Có thể hủy offboarding sau khi đã tạo không?
+A: Admin/HR có thể hủy offboarding nếu nhân viên quyết định không nghỉ việc nữa. Nhấn "Hủy" trong chi tiết hồ sơ và ghi rõ lý do.
+
+Q: Tài liệu bàn giao được lưu trữ ở đâu?
+A: Tất cả form và tài liệu bàn giao được lưu trong hệ thống, có thể xuất ra PDF từ chi tiết hồ sơ offboarding.
+
+Q: Exit interview có bắt buộc không?
+A: Tùy thuộc vào cấu hình workflow của từng tenant. Nếu HR đặt bước này là bắt buộc thì phải hoàn thành trước khi đóng hồ sơ.

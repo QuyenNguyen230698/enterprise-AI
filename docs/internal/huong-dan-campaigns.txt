@@ -1,0 +1,57 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE CAMPAIGNS (CHIẾN DỊCH EMAIL)
+=========================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Campaigns cho phép tạo và quản lý các chiến dịch email marketing, thông báo nội bộ hoặc email hàng loạt gửi đến các nhóm đối tượng đã được cấu hình trước.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem danh sách chiến dịch
+   - Vào menu "Campaigns" từ thanh điều hướng.
+   - Danh sách hiển thị tên chiến dịch, trạng thái, ngày gửi, số người nhận.
+
+2. Tạo chiến dịch mới
+   - Nhấn nút "Tạo chiến dịch".
+   - Đặt tên chiến dịch, chọn template email (từ module Templates).
+   - Chọn danh sách người nhận (từ module Email Lists).
+   - Đặt lịch gửi (ngay lập tức hoặc lên lịch theo thời gian).
+   - Nhấn "Lưu nháp" hoặc "Gửi ngay".
+
+3. Quản lý chiến dịch
+   - Nháp (Draft): Chưa gửi, có thể chỉnh sửa.
+   - Đã lên lịch (Scheduled): Sẽ gửi theo thời gian đã đặt.
+   - Đang gửi (Sending): Đang trong quá trình gửi.
+   - Đã hoàn thành (Sent): Đã gửi xong, có thể xem báo cáo.
+
+4. Xem báo cáo chiến dịch
+   - Nhấn vào chiến dịch đã gửi xong.
+   - Xem số liệu: tổng gửi, đã mở, đã nhấp, bounce, unsubscribe.
+
+LƯU Ý
+------
+- Chỉ Admin và SuperAdmin mới có thể tạo và gửi chiến dịch.
+- Cần tạo template và email list trước khi tạo chiến dịch.
+- Kiểm tra kỹ nội dung trước khi gửi vì email đã gửi không thể thu hồi.
+- Hệ thống tự động xử lý danh sách unsubscribe, không gửi đến người đã hủy đăng ký.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Tôi tạo chiến dịch xong nhưng không gửi được?
+A: Kiểm tra: (1) Email list có người nhận hợp lệ không, (2) Template đã được chọn chưa, (3) Cấu hình SMTP trong Settings > Email Config đã đúng chưa.
+
+Q: Tại sao tỷ lệ mở email thấp?
+A: Có thể do: tiêu đề email chưa hấp dẫn, thời điểm gửi không phù hợp (gửi vào cuối tuần hoặc ngoài giờ làm việc), hoặc email vào thư mục spam của người nhận.
+
+Q: Có thể hủy chiến dịch đã lên lịch không?
+A: Có, nhấn vào chiến dịch trạng thái "Scheduled" và chọn "Hủy lịch" để chuyển về trạng thái Nháp.
+
+Q: Giới hạn số email gửi mỗi ngày là bao nhiêu?
+A: Tùy thuộc vào cấu hình SMTP và gói dịch vụ. Liên hệ SuperAdmin để biết giới hạn hiện tại của tenant bạn.
+
+Q: Làm sao để xem người nào đã mở email?
+A: Trong báo cáo chiến dịch, nhấn vào số liệu "Đã mở" để xem danh sách chi tiết.

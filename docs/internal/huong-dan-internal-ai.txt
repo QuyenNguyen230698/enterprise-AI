@@ -1,0 +1,106 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE AI NỘI BỘ (INTERNAL AI)
+====================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+AI Nội bộ là trợ lý AI thông minh được tích hợp kiến thức từ tài liệu nội bộ công ty. Nhân viên có thể đặt câu hỏi về quy trình, chính sách, và tài liệu mà AI sẽ trả lời dựa trên kho tri thức đã được nạp vào hệ thống.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. TAB CHAT - Hỏi đáp với AI
+
+1.1. Bắt đầu cuộc hội thoại mới
+   - Vào menu "AI Nội bộ" từ thanh điều hướng.
+   - Nhấn "Cuộc hội thoại mới" trên sidebar trái, hoặc gõ câu hỏi ngay vào ô chat.
+   - AI sẽ tìm kiếm trong kho tài liệu và trả lời.
+
+1.2. Gửi câu hỏi
+   - Gõ câu hỏi vào ô nhập liệu phía dưới.
+   - Nhấn Enter hoặc nút mũi tên để gửi.
+   - AI hỗ trợ câu hỏi tiếng Việt và tiếng Anh.
+
+1.3. Chọn tài liệu cụ thể làm ngữ cảnh
+   - Nhấn icon database (hình trụ) trong thanh công cụ chat.
+   - Tìm và chọn tài liệu muốn AI tập trung vào.
+   - AI sẽ ưu tiên trả lời dựa trên tài liệu đã chọn.
+
+1.4. Đính kèm file
+   - Nhấn icon kẹp giấy để đính kèm file (PDF, DOCX, XLSX, TXT, hình ảnh).
+   - AI sẽ phân tích nội dung file và trả lời câu hỏi liên quan.
+
+1.5. Chọn mô hình AI
+   - Auto: Hệ thống tự chọn mô hình phù hợp nhất.
+   - Gemini: Google Gemini 2.0 Flash.
+   - HuggingFace: DeepSeek V3.
+   - PEB: Qwen3 on-premise (bảo mật cao nhất).
+
+1.6. Quản lý lịch sử hội thoại
+   - Sidebar trái hiển thị tất cả cuộc hội thoại.
+   - Nhấn vào để xem lại lịch sử.
+   - Đổi tên: Nhấn icon bút chì cạnh tên hội thoại.
+   - Xóa: Nhấn icon thùng rác.
+   - Tìm kiếm: Nhấn "Tìm kiếm" trên sidebar.
+
+1.7. Tính năng bổ sung
+   - Tóm tắt hội thoại: Nhấn icon tóm tắt trên thanh công cụ để AI tóm tắt toàn bộ hội thoại.
+   - Xuất PDF: Nhấn icon tải xuống để lưu hội thoại dưới dạng PDF.
+   - Chia sẻ: Nhấn icon chia sẻ để tạo link chia sẻ (có hạn 7 ngày).
+   - Đánh giá phản hồi: Nhấn thumbs up/down để đánh giá chất lượng câu trả lời.
+
+2. TAB TÀI LIỆU - Quản lý kho tri thức
+
+2.1. Duyệt tài liệu
+   - Chọn danh mục từ sidebar trái: Nhân sự & HR, Pháp lý, Quy trình, Tài chính...
+   - Tìm kiếm tài liệu theo tên bằng ô tìm kiếm.
+   - Lọc theo loại file: PDF, Word, Excel.
+   - Lọc theo trạng thái: Indexed (sẵn sàng), Processing (đang xử lý).
+
+2.2. Xem tài liệu
+   - Nhấn icon mắt để xem tài liệu ngay trong trình duyệt (PDF, Word, Excel, TXT).
+
+2.3. Upload tài liệu (Admin)
+   - Nhấn nút "Upload" trên toolbar.
+   - Chọn loại tài liệu: Nội bộ (chỉ nhân viên) hoặc Công khai (chatbot website).
+   - Chọn danh mục phù hợp.
+   - Kéo thả hoặc chọn file từ máy tính (tối đa 10MB).
+   - Nhấn "Nạp vào kho".
+
+2.4. Tạo danh mục mới (Admin)
+   - Nhấn icon folder+ trên toolbar.
+   - Đặt Tên danh mục, Key (slug viết thường), và Loại (Nội bộ/Công khai/Cả hai).
+
+PHÂN QUYỀN
+-----------
+- Tất cả nhân viên (Member): Xem và chat với AI, xem tài liệu nội bộ.
+- Admin: Thêm quyền upload tài liệu, tạo danh mục, xóa tài liệu, quản lý scope.
+- SuperAdmin: Toàn quyền, kể cả quản lý phân quyền xem tài liệu theo role.
+
+LƯU Ý
+------
+- AI chỉ trả lời dựa trên tài liệu đã được nạp vào hệ thống. Tài liệu chưa được index (trạng thái Processing) chưa thể sử dụng.
+- Tài liệu "Chỉ Admin" không hiển thị cho nhân viên thường.
+- Không nạp thông tin nhạy cảm như mật khẩu, thông tin cá nhân cụ thể vào kho tài liệu công khai.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: AI trả lời không chính xác với chính sách công ty?
+A: AI chỉ biết những gì đã được nạp vào. Nếu tài liệu chưa được cập nhật, AI sẽ trả lời theo phiên bản cũ. Hãy báo Admin để cập nhật tài liệu mới nhất.
+
+Q: Tài liệu tôi upload xong nhưng AI chưa biết?
+A: Sau khi upload, hệ thống cần thời gian xử lý (indexing) từ 1-5 phút tùy kích thước file. Khi trạng thái chuyển từ "Processing" sang "Indexed" thì AI đã có thể sử dụng.
+
+Q: AI bị lỗi "Không tìm thấy thông tin"?
+A: Thông tin bạn hỏi chưa có trong kho tài liệu, hoặc câu hỏi quá chung chung. Thử hỏi cụ thể hơn, hoặc chọn tài liệu cụ thể làm ngữ cảnh.
+
+Q: Mô hình nào nên dùng để đảm bảo bảo mật?
+A: Chọn mô hình PEB (Qwen3 on-premise) vì dữ liệu không gửi ra ngoài mà xử lý hoàn toàn trên server nội bộ công ty.
+
+Q: Có thể xóa tất cả tài liệu và upload lại không?
+A: Admin có thể xóa từng tài liệu. Tính năng "Xóa tất cả" có trong menu quản lý tài liệu với xác nhận 2 bước để tránh xóa nhầm.
+
+Q: Lịch sử hội thoại được lưu bao lâu?
+A: Lịch sử được lưu vô thời hạn trừ khi bạn tự xóa hoặc Admin xóa theo chính sách lưu trữ của công ty.

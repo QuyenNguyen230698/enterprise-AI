@@ -1,0 +1,62 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE EDITOR (TRÌNH SOẠN THẢO EMAIL)
+============================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Editor là trình soạn thảo email trực quan (WYSIWYG) dạng kéo thả, dùng để thiết kế các template email đẹp, đa dạng bố cục mà không cần biết code. Đây là công cụ core để tạo Templates cho Campaigns.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Khởi động Editor
+   - Editor thường được mở từ Module Templates khi tạo hoặc chỉnh sửa template.
+   - Giao diện chia 3 vùng: Panel block trái, Canvas giữa, Panel thuộc tính phải.
+
+2. Thêm nội dung
+   - Kéo block từ panel trái vào canvas: Text, Image, Button, Spacer, Divider, Social...
+   - Nhấp đúp vào block để chỉnh sửa nội dung trực tiếp.
+   - Kéo để thay đổi thứ tự các block.
+
+3. Chỉnh sửa thuộc tính
+   - Chọn block muốn chỉnh → Panel phải hiển thị các tùy chọn: màu sắc, font, padding, link...
+   - Chỉnh background toàn bộ email: Nhấn vào vùng trống ngoài block.
+
+4. Biến động (Merge Tags)
+   - Trong block Text, gõ {{ để xem danh sách biến có sẵn.
+   - Ví dụ: {{first_name}} - tên, {{unsubscribe_url}} - link hủy đăng ký.
+   - Luôn đặt {{unsubscribe_url}} trong template để tuân thủ chống spam.
+
+5. Preview
+   - Nhấn "Preview" để xem bản desktop và mobile.
+   - Nhấn "Send Test" để gửi email test đến địa chỉ bạn chỉ định.
+
+6. Lưu template
+   - Nhấn "Save" hoặc Ctrl+S để lưu.
+   - Hệ thống tự động lưu nháp mỗi 60 giây.
+
+7. Xuất HTML
+   - Nhấn "Export HTML" để lấy mã HTML của template.
+   - Dùng để tích hợp vào các hệ thống email khác nếu cần.
+
+LƯU Ý
+------
+- Luôn preview trên mobile trước khi publish vì hơn 60% email được đọc trên điện thoại.
+- Ảnh trong email nên có alt text để hiển thị khi ảnh bị block.
+- Tránh dùng quá nhiều ảnh, kích thước khuyến nghị dưới 600KB tổng.
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Block không kéo được vào canvas?
+A: Thử làm mới trang và thao tác lại. Nếu vẫn không được, xóa cache trình duyệt hoặc thử trình duyệt khác (Chrome được khuyến nghị).
+
+Q: Ảnh không hiển thị sau khi upload?
+A: Kiểm tra định dạng file (JPG, PNG, GIF, WebP) và kích thước dưới 5MB. Ảnh cần được host tại URL public để người nhận xem được.
+
+Q: Làm sao để template hiển thị đẹp trên cả Gmail và Outlook?
+A: Dùng inline CSS, tránh external CSS, dùng table cho layout, không dùng flexbox hoặc grid. Block "Safe" trong editor đã được tối ưu cho compatibility.
+
+Q: Tôi vô tình xóa mất nội dung, có thể hoàn tác không?
+A: Dùng Ctrl+Z để undo. Nếu đã lưu rồi thì không thể hoàn tác, hãy kiểm tra xem có bản nháp tự lưu nào không trong lịch sử phiên bản.

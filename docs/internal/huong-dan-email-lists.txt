@@ -1,0 +1,55 @@
+HƯỚNG DẪN SỬ DỤNG - MODULE EMAIL LISTS (DANH SÁCH EMAIL)
+==========================================================
+Danh mục: Quy trình
+Phiên bản: 1.0 | Cập nhật: 2026-05
+
+MÔ TẢ
+------
+Module Email Lists quản lý các danh sách người nhận email được dùng trong các chiến dịch (Campaigns). Mỗi danh sách có thể chứa nhiều địa chỉ email và có thể được chia sẻ cho nhiều chiến dịch khác nhau.
+
+HƯỚNG DẪN SỬ DỤNG
+------------------
+1. Xem danh sách email lists
+   - Vào menu "Email Lists" từ thanh điều hướng.
+   - Hiển thị tên list, số lượng email, ngày tạo, và trạng thái.
+
+2. Tạo danh sách mới
+   - Nhấn "Tạo danh sách".
+   - Đặt tên và mô tả cho danh sách.
+   - Thêm email thủ công hoặc import từ file CSV.
+   - Format CSV: mỗi dòng một email, hoặc có các cột: email, name, tags.
+
+3. Quản lý thành viên trong list
+   - Nhấn vào tên danh sách để xem chi tiết.
+   - Thêm/xóa từng email, hoặc import hàng loạt.
+   - Xem trạng thái từng email: active, unsubscribed, bounced.
+
+4. Báo cáo danh sách
+   - Mỗi email list có tab "Report" hiển thị lịch sử các chiến dịch đã dùng list này.
+   - Thống kê tỷ lệ mở, nhấp, bounce của từng chiến dịch.
+
+5. Phân đoạn (Segmentation)
+   - Có thể tag email với các nhãn để phân đoạn theo phòng ban, khu vực...
+   - Khi tạo chiến dịch có thể lọc theo tag.
+
+LƯU Ý
+------
+- Hệ thống tự động loại email trùng lặp khi import.
+- Email đã unsubscribe sẽ không nhận được bất kỳ chiến dịch nào dù được thêm lại.
+- Nên đặt tên danh sách rõ ràng theo mục đích: "Nhân viên toàn công ty", "Khách hàng VIP Q1/2026"...
+
+---
+FAQ - CÂU HỎI THƯỜNG GẶP
+--------------------------
+
+Q: Import CSV không thành công?
+A: Kiểm tra: (1) File đúng định dạng CSV (UTF-8), (2) Cột email phải có tên là "email" ở dòng đầu tiên, (3) Mỗi email phải đúng định dạng có @ và domain.
+
+Q: Tôi xóa email khỏi list rồi nhưng người đó vẫn nhận email?
+A: Nếu chiến dịch đã được gửi trước khi xóa thì email đã được gửi rồi. Việc xóa chỉ có hiệu lực cho chiến dịch tiếp theo.
+
+Q: Làm sao để biết danh sách nào đang được dùng trong chiến dịch nào?
+A: Vào chi tiết email list, tab "Báo cáo" hiển thị tất cả chiến dịch đã/đang sử dụng danh sách này.
+
+Q: Có giới hạn số email trong một list không?
+A: Không có giới hạn cứng từ phần mềm, nhưng giới hạn thực tế phụ thuộc vào cấu hình SMTP và gói dịch vụ. Khuyến nghị không vượt quá 10,000 email/list để đảm bảo hiệu năng.
