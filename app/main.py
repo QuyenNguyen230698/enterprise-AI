@@ -19,7 +19,7 @@ async def lifespan(app: FastAPI):
     # Startup: docs watcher
     try:
         from app.services.docs_watcher import start_docs_watcher, scan_and_index_existing
-        await scan_and_index_existing()
+        asyncio.create_task(scan_and_index_existing())
         observer = start_docs_watcher()
     except Exception as e:
         print(f"[startup] Docs watcher failed to start: {e}")
