@@ -9,6 +9,24 @@ def get_database_session(db: Session = Depends(get_db)):
 def get_current_admin(admin: dict = Depends(require_admin)):
     return admin
 
-def get_current_chat_user(user: dict = Depends(require_permission("KNOWLEDGE"))):
-    return user
+def get_current_chat_user(user: dict = Depends(get_current_user)):
+    """
+    Cho phép truy cập nếu có quyền KNOWLEDGE, Chat AI hoặc Documents.
+    Dùng cho các tính năng cơ bản (xem thread, chat, xem tài liệu).
+    """
+    if user.get("isSuperAdmin"):
+        return user
+        
+    perms = user.get("permissions", {})
+    # Kiểm tra bất kỳ quyền nào liên quan đến Knowledge/AI
+    allowed_keys = {"KNOWLEDGE", "CHAT AI", "DOCUMENTS"}
+    has_perm = any(k.upper() in allowed_keys for k in perms.keys() if "view" in perms.get(k, []))
+    
+    if has_perm:
+        return user
+        
+    raise HTTPException(
+        status_code=403,
+        detail="Bạn không có quyền truy cập Chat AI / Tài liệu."
+    )
 

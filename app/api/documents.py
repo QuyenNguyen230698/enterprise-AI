@@ -7,7 +7,7 @@ import re
 import secrets
 import time
 
-from app.api.dependencies import get_database_session, get_current_admin, get_current_chat_user
+from app.api.dependencies import get_database_session, get_current_admin, get_current_chat_user, require_super_admin, require_admin
 from app.schemas.document import (
     DocumentResponse, DocumentStatusResponse, UploadMetadata,
     ScopeInfo, CategoryInfo, VALID_SCOPES, VALID_CATEGORIES,
@@ -117,7 +117,7 @@ def get_categories(scope: Optional[str] = None):
 @router.get("/categories", response_model=List[CategoryInfo])
 def list_all_categories(
     scope: Optional[str] = None,
-    _admin: dict = Depends(get_current_admin),
+    _admin: dict = Depends(require_super_admin),
 ):
     """Trả về danh sách tất cả category (CATEGORY_META + _custom_categories)."""
     merged = {**CATEGORY_META, **_custom_categories}
@@ -132,7 +132,7 @@ def list_all_categories(
 @router.post("/categories", response_model=CategoryInfo, status_code=201)
 def create_category(
     body: CategoryCreateBody,
-    _admin: dict = Depends(get_current_admin),
+    _admin: dict = Depends(require_super_admin),
 ):
     """Tạo custom category mới lưu vào bộ nhớ (không cần DB)."""
     # Validate key format: chỉ a-z, 0-9, dấu gạch ngang
@@ -173,7 +173,7 @@ def create_category(
 def update_category(
     key: str,
     body: CategoryUpdateBody,
-    _admin: dict = Depends(get_current_admin),
+    _admin: dict = Depends(require_super_admin),
 ):
     """Cập nhật label và scope của một category (built-in hoặc custom)."""
     valid_cat_scopes = {"internal", "public", "both"}
@@ -201,7 +201,7 @@ def update_category(
 @router.delete("/categories/{key}")
 def delete_category(
     key: str,
-    _admin: dict = Depends(get_current_admin),
+    _admin: dict = Depends(require_super_admin),
 ):
     """Xóa một custom category. Không thể xóa category mặc định (built-in)."""
     if key in CATEGORY_META:
@@ -222,7 +222,7 @@ def delete_category(
 @router.delete("/all")
 def delete_all_documents(
     db: Session = Depends(get_database_session),
-    admin: dict = Depends(get_current_admin),
+    admin: dict = Depends(require_super_admin),
 ):
     """Xóa toàn bộ tài liệu trong DB và file vật lý trên disk."""
     from app.models.document import DocumentChunk
@@ -265,7 +265,7 @@ async def upload_document(
     category: str = Form("other"),
     description: Optional[str] = Form(None),
     db: Session = Depends(get_database_session),
-    user: dict = Depends(get_current_chat_user),
+    user: dict = Depends(require_admin),
 ):
     # ── Validate file ──────────────────────────────────────────────────────────
     if not file.filename:
